@@ -1,0 +1,11 @@
+# Python dependencies (too large for GitHub)
+_internal/
+
+# Temporary files
+debug_match/
+toAttack.png
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
