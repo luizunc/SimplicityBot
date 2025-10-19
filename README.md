@@ -2,7 +2,6 @@
 
 [![Version](https://img.shields.io/badge/version-17.477.9-blue.svg)](https://github.com/luizunc/SimplicityBot)
 [![Python](https://img.shields.io/badge/python-3.12-green.svg)](https://www.python.org/)
-[![License](https://img.shields.io/badge/license-MIT-orange.svg)](LICENSE)
 [![Status](https://img.shields.io/badge/status-active-success.svg)](https://github.com/luizunc/SimplicityBot)
 
 > **⚡ Currently working on version 17.477.9**
